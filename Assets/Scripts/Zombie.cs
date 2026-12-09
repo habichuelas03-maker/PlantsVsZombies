@@ -9,8 +9,13 @@ public class Zombie : Character
     private Health currentTarget;
     public event Action<Zombie> onDie;
     public event Action onWin;
+    public event Action <Zombie> RegisterEnemy;
     private bool hasWon;
     private bool canAttack;
+    protected int currentLane;
+    public int CurrentLane { set { currentLane = value; } }
+    protected void RegisterEnemyZombie(Zombie enemy)
+
     protected override void Awake()
     {
         base.Awake();
