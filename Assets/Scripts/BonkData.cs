@@ -10,5 +10,3 @@ public class BonkData : PlantData
     public string punchSound;
     public float punchTime = 1f;
 }
- 
- 

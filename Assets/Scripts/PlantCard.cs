@@ -3,7 +3,7 @@ using TMPro;
 using UnityEngine.Events;
 using System;
 using UnityEngine.EventSystems;
- 
+
 public class PlantCard : MonoBehaviour, IPointerDownHandler
 {
     [SerializeField]
@@ -27,10 +27,8 @@ public class PlantCard : MonoBehaviour, IPointerDownHandler
             onPlantBought?.Invoke(plant.transform);
         }
     }
- 
     public void OnPointerDown(PointerEventData eventData)
     {
         TryToBuyPlant();
     }
 }
- 
