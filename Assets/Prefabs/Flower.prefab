@@ -10,8 +10,8 @@ GameObject:
   m_Component:
   - component: {fileID: 341906176740553664}
   - component: {fileID: 5107676537846174670}
-  - component: {fileID: 1200867090708891751}
   - component: {fileID: 8861112340648879947}
+  - component: {fileID: 6063682128948702686}
   m_Layer: 7
   m_Name: ZoneDetector
   m_TagString: Untagged
@@ -55,19 +55,6 @@ SphereCollider:
   serializedVersion: 3
   m_Radius: 0.5
   m_Center: {x: 0, y: 0, z: 0}
---- !u!114 &1200867090708891751
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 3659455915387689364}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 3ffb75166ae2e6d49ba83e47ab47473d, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::FlowerZoneDetected
-  zoneDetector: {fileID: 5107676537846174670}
 --- !u!54 &8861112340648879947
 Rigidbody:
   m_ObjectHideFlags: 0
@@ -95,6 +82,19 @@ Rigidbody:
   m_Interpolate: 0
   m_Constraints: 0
   m_CollisionDetection: 0
+--- !u!114 &6063682128948702686
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3659455915387689364}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c9a2960c69b2e194ea9bdf030a7e6e76, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::FlowerZoneDetector
+  zoneDetector: {fileID: 5107676537846174670}
 --- !u!1 &6307491342312777213
 GameObject:
   m_ObjectHideFlags: 0
@@ -195,9 +195,10 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
-  onTakeDamage:
+  OnTakeDamage:
     m_PersistentCalls:
       m_Calls: []
+  lossHealthEvents: []
 --- !u!114 &6100531821686428403
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -215,7 +216,7 @@ MonoBehaviour:
   blinkDuration: 3
   price: 1
   flowerData: {fileID: 11400000, guid: 0aedd79b32c2ca640a174263f57bb42f, type: 2}
-  zoneDetector: {fileID: 1200867090708891751}
+  zoneDetector: {fileID: 6063682128948702686}
 --- !u!1001 &139252266742899544
 PrefabInstance:
   m_ObjectHideFlags: 0

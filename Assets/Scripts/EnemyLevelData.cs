@@ -1,11 +1,9 @@
 using UnityEngine;
- 
 [System.Serializable]
 public class EnemyLevelData
 {
-    public EnemyLevelData[] enemies;
+    public EnemyData[] enemies;
 }
- 
 [System.Serializable]
 public class EnemyData
 {

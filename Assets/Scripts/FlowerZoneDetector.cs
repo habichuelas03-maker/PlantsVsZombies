@@ -22,5 +22,3 @@ public class FlowerZoneDetector : MonoBehaviour
         zoneDetector.enabled = false;
     }
 }
- 
- 

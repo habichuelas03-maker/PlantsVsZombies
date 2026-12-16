@@ -8,3 +8,4 @@ public class PlantData : ScriptableObject
     public string deathSound;
     public float maxHealth;
 }
+ 

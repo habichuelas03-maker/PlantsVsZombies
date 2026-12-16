@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f6d9891c22aa4b64d8b5054c675b2b7b, type: 3}
+  m_Name: BigZombie
+  m_EditorClassIdentifier: Assembly-CSharp::ZombieData
+  maxHealth: 200
+  moveSpeed: 0.5
+  damage: 100
+  attackRange: 2
+  attackCooldown: 2
+  hitTime: 1
+  attackParticles: {fileID: 8400359471215451032, guid: a6e880c68bba813489973cc0d64199f8, type: 3}
+  deathParticles: {fileID: 4666800812345586147, guid: a98959f79cfaeea47b30b704ce280df4, type: 3}
+  attackSound: Gargantuar_Attack
+  deathSound: Gargantuar_Die
+  appearSound: Gargantuar_Appear
+  hitSound: ZombieHit

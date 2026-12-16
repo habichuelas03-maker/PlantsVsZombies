@@ -1,5 +1,5 @@
 using UnityEngine;
-
+ 
 public class Plant : Character
 {
     [SerializeField]
