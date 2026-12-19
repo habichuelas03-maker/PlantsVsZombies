@@ -214,7 +214,7 @@ MonoBehaviour:
   characterAnimator: {fileID: 5546291565672894387}
   initialRotationY: 0
   blinkDuration: 3
-  price: 1
+  price: 2
   flowerData: {fileID: 11400000, guid: 0aedd79b32c2ca640a174263f57bb42f, type: 2}
   zoneDetector: {fileID: 6063682128948702686}
 --- !u!1001 &139252266742899544

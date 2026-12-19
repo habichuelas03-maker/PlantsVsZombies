@@ -119,9 +119,10 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
-  onTakeDamage:
+  OnTakeDamage:
     m_PersistentCalls:
       m_Calls: []
+  lossHealthEvents: []
 --- !u!114 &8583839966647459830
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -137,7 +138,7 @@ MonoBehaviour:
   characterAnimator: {fileID: 9085145555946715735}
   initialRotationY: 90
   blinkDuration: 3
-  price: 1
+  price: 6
   shooterPlantData: {fileID: 11400000, guid: 9f6e944eaed596747b69b1e5af251da3, type: 2}
   shootPivot: {fileID: 3822403821198816645}
 --- !u!114 &1105507742217741723
@@ -153,7 +154,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DetectTarget
   targetTag: Zombie
-  rayHeightOffset: 0.5
+  rayHeighOffset: 0.5
   targetLayer:
     serializedVersion: 2
     m_Bits: 256

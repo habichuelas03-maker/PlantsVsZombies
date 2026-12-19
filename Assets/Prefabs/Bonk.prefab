@@ -136,7 +136,7 @@ MonoBehaviour:
   characterAnimator: {fileID: 3215496501607398135}
   initialRotationY: 90
   blinkDuration: 3
-  price: 1
+  price: 2
   bonkData: {fileID: 11400000, guid: 16510e570c365b444b18401b5735f693, type: 2}
 --- !u!1001 &2986959353309518899
 PrefabInstance:

@@ -21932,7 +21932,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Retry
+  m_text: Resume
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: ade28cb855bcb084ca0f8a64a6e415d9, type: 2}
   m_sharedMaterial: {fileID: 2100000, guid: 87ae9fa2999a49a47beb7d481c38c9c6, type: 2}
